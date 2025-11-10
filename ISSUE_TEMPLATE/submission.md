@@ -8,11 +8,11 @@ assignees: ''
 
 ## 👤 Candidate Information
 
-**Full Name:** 
-**Email:** 
-**LinkedIn:** _(optional)_
-**Location:** _(optional)_
-**Submission Date:** 
+**Full Name:** Ayşenur Can  
+**Email:** aysenurgcan@gmail.com
+**LinkedIn:** (https://tr.linkedin.com/in/ay%C5%9Fenurcan/)
+**Location:** Pendik/İstanbul
+**Submission Date:** 2025-11-10
 
 ---
 
@@ -30,7 +30,7 @@ assignees: ''
 
 ## ⏱️ Time Tracking
 
-**Total time spent:** ___ hours
+**Total time spent:** _ hours
 
 **Breakdown:**
 - Log analysis: ___ hours
@@ -43,9 +43,11 @@ assignees: ''
 ## 🎯 Summary
 
 ### Attack Vectors Identified
-1. 
-2. 
-3. 
+1. Phishing
+2. Mobile API - Broken Access
+Control
+3. Web Application - SQL
+Injection
 
 ### Key Findings
 - 
@@ -79,28 +81,28 @@ assignees: ''
 
 Please confirm:
 
-- [ ] Report is max 5 pages
-- [ ] Video is 10-15 minutes
-- [ ] All log files were analyzed
-- [ ] Timeline is timezone-corrected
-- [ ] Framework mappings included (ISO 27001, NIST, OWASP)
+- [x] Report is max 5 pages
+- [x] Video is 10-15 minutes
+- [x] All log files were analyzed
+- [x] Timeline is timezone-corrected
+- [x] Framework mappings included (ISO 27001, NIST, OWASP)
 - [ ] Architecture diagram included
-- [ ] Video link is tested and working
-- [ ] No plagiarism / proper attribution
-- [ ] Original work, not AI-generated
+- [x] Video link is tested and working
+- [x] No plagiarism / proper attribution
+- [x] Original work, not AI-generated
 
 ---
 
 ## 💬 Optional Feedback
 
 **What did you think of this lab?**
-
+This was a great opportunity for learning incident response. I really enjoyed working on it. 
 
 **Any suggestions for improvement?**
-
+I have one for me which is i was out of town so i couldn't give the time i wanted. It would been better. 
 
 **Would you recommend this to others?**
-- [ ] Yes
+- [x] Yes
 - [ ] No
 - [ ] Maybe
 
@@ -110,10 +112,10 @@ Please confirm:
 
 **Preferred contact method:**
 - [ ] Email
-- [ ] LinkedIn
+- [x] LinkedIn
 - [ ] GitHub
 
-**Best time to reach you:**
+**Best time to reach you:** 12:00-17:00
 
 
 ---
@@ -122,8 +124,8 @@ Please confirm:
 
 I declare that this submission is my original work and I have followed all guidelines.
 
-**Name:** 
-**Date:** 
+**Name:** Ayşenur Can
+**Date:** 2025-11-10
 
 ---
 
